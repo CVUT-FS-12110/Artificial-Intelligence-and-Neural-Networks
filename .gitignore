@@ -159,11 +159,20 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 .idea/
 
+# Local instructor materials, answer keys and worked solutions for lab 05
+/05-ML-Introduction/alternative-90min-cz/
+
 # Local worked solutions for lab 08
 /08-Data-preprocessing/*-solution-*.ipynb
 
 # Local notebook builders for lab 09
 /09-Perceptron/_build/
 
-# Local notebook builders for lab 10
+# Local notebook builders for labs 10-12
 /10-SVM/_build/
+/11-MLP-CNN-Autoencoder/_build/
+/12-RNN-Transformer/_build/
+
+# Lab 11: downloaded MNIST and the local homework solution
+/11-MLP-CNN-Autoencoder/data/
+/11-MLP-CNN-Autoencoder/mlp-pieces-homework-solution-*.ipynb

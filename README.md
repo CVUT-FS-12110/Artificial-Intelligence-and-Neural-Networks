@@ -67,4 +67,16 @@ Each part comes in Czech and English.
 - Worked solution of the practical part: [CZ](10-SVM/svm-practice-solution-cz.ipynb) /
   [EN](10-SVM/svm-practice-solution-en.ipynb).
 
+### [11 - Multilayer, Convolutional Networks and Autoencoders](11-MLP-CNN-Autoencoder)
+MLP and backpropagation, convolution and pooling, data augmentation, autoencoders. Each part comes in Czech and English.
+
+- Educational part with interactive visualisations: [CZ](11-MLP-CNN-Autoencoder/mlp-cnn-ae-visual-cz.ipynb) /
+  [EN](11-MLP-CNN-Autoencoder/mlp-cnn-ae-visual-en.ipynb).
+- Practical part in PyTorch (MLP vs CNN on digits, shifted digits, augmentation, autoencoder for an unseen digit): [CZ](11-MLP-CNN-Autoencoder/mlp-cnn-ae-practice-cz.ipynb) /
+  [EN](11-MLP-CNN-Autoencoder/mlp-cnn-ae-practice-en.ipynb).
+- Worked solution: [CZ](11-MLP-CNN-Autoencoder/mlp-cnn-ae-practice-solution-cz.ipynb) /
+  [EN](11-MLP-CNN-Autoencoder/mlp-cnn-ae-practice-solution-en.ipynb).
+- MLP in detail and homework (approximation by ReLU pieces neuron by neuron, MNIST, pump faults; homework: playing with the architecture): [CZ](11-MLP-CNN-Autoencoder/mlp-pieces-homework-cz.ipynb) /
+  [EN](11-MLP-CNN-Autoencoder/mlp-pieces-homework-en.ipynb).
+
 See also: [Lecture slides](https://docs.google.com/presentation/d/1mFdYh_nIXf68r9mZ0f5pa6WEtTBiMGAh/edit?usp=sharing&ouid=110257199797152894121&rtpof=true&sd=true)
