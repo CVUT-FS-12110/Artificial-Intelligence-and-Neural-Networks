@@ -79,4 +79,16 @@ MLP and backpropagation, convolution and pooling, data augmentation, autoencoder
 - MLP in detail and homework (approximation by ReLU pieces neuron by neuron, MNIST, pump faults; homework: playing with the architecture): [CZ](11-MLP-CNN-Autoencoder/mlp-pieces-homework-cz.ipynb) /
   [EN](11-MLP-CNN-Autoencoder/mlp-pieces-homework-en.ipynb).
 
+### [12 - Recurrent Networks and the Transformer](12-RNN-Transformer)
+RNN state and vanishing gradient through time, LSTM and GRU, attention, positional encoding, text generation. Each part comes in Czech and English.
+
+- Educational part with interactive visualisations: [CZ](12-RNN-Transformer/rnn-transformer-visual-cz.ipynb) /
+  [EN](12-RNN-Transformer/rnn-transformer-visual-en.ipynb).
+- Practical part in PyTorch (adding problem with RNN, GRU and LSTM; a small character-level Transformer with temperature and top-k): [CZ](12-RNN-Transformer/rnn-transformer-practice-cz.ipynb) /
+  [EN](12-RNN-Transformer/rnn-transformer-practice-en.ipynb).
+- Worked solution: [CZ](12-RNN-Transformer/rnn-transformer-practice-solution-cz.ipynb) /
+  [EN](12-RNN-Transformer/rnn-transformer-practice-solution-en.ipynb).
+- Demonstration for Google Colab (a small pretrained language model from the inside; sentence transformer for search, labelling, anonymisation and chat): [CZ](12-RNN-Transformer/llm-inside-cz.ipynb) /
+  [EN](12-RNN-Transformer/llm-inside-en.ipynb).
+
 See also: [Lecture slides](https://docs.google.com/presentation/d/1mFdYh_nIXf68r9mZ0f5pa6WEtTBiMGAh/edit?usp=sharing&ouid=110257199797152894121&rtpof=true&sd=true)
